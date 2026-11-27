@@ -5,7 +5,7 @@
 В основе библиотеки используются YOLO, ByteTrack и OpenCV.
 
 ## Структура проекта
-'''text
+```text
 roadmind_library/
 │
 ├── README.md
@@ -16,7 +16,7 @@ roadmind_library/
     ├── __init__.py
     ├── crossing.py
     └── geometry.py
-'''
+```
 
 ### Описание файлов
 - README.md - общая информация о проекте.
